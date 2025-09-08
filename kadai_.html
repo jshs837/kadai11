@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>オシャレなサイト</title>
+  <link rel="stylesheet" href="kadai.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">My Stylish Site</h1>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#works">Works</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>シンプルで美しいデザイン</h2>
+      <p>洗練されたウェブ体験をあなたに。</p>
+    </div>
+  </section>
+
+  <section id="about" class="section fade-in">
+    <div class="container">
+      <h2>About</h2>
+      <p>このサイトは、モダンなデザインとユーザビリティを追求したサンプルです。</p>
+    </div>
+  </section>
+
+  <section id="works" class="section fade-in">
+    <div class="container">
+      <h2>Works</h2>
+      <div class="works-grid">
+        <div class="work-item">Project 1</div>
+        <div class="work-item">Project 2</div>
+        <div class="work-item">Project 3</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section fade-in">
+    <div class="container">
+      <h2>Contact</h2>
+      <p>お問い合わせはメールでお願いします。</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 My Stylish Site</p>
+    </div>
+  </footer>
+
+  <script>
+    // フェードインアニメーション
+    const faders = document.querySelectorAll('.fade-in');
+    const options = {
+      threshold: 0.1,
+    };
+
+    const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('appear');
+        appearOnScroll.unobserve(entry.target);
+      });
+    }, options);
+
+    faders.forEach(fader => {
+      appearOnScroll.observe(fader);
+    });
+  </script>
+</body>
+</html>
+<!-- 例：Aboutセクション追加 -->
+<section id="about" class="section fade-in">
+  <div class="container">
+    <div class="section-header">
+      <h2><a href="#about-detail">About</a></h2>
+      <a class="info-icon" href="#about-detail" title="詳細を見る">i</a>
+    </div>
+    <p>このサイトは、モダンなデザインとユーザビリティを追求したサンプルです。</p>
+  </div>
+</section>
+
+<!-- Worksセクション追加 -->
+<section id="works" class="section fade-in">
+  <div class="container">
+    <div class="section-header">
+      <h2><a href="#works-detail">Works</a></h2>
+      <a class="info-icon" href="#works-detail" title="詳細を見る">i</a>
+    </div>
+    <div class="works-grid">
+      <div class="work-item">Project 1</div>
+      <div class="work-item">Project 2</div>
+      <div class="work-item">Project 3</div>
+    </div>
+  </div>
+</section>
+
+<!-- Contactセクション追加 -->
+<section id="contact" class="section fade-in">
+  <div class="container">
+    <div class="section-header">
+      <h2><a href="#contact-detail">Contact</a></h2>
+      <a class="info-icon" href="#contact-detail" title="詳細を見る">i</a>
+    </div>
+    <p>お問い合わせはメールでお願いします。</p>
+  </div>
+</section>
+<!-- Highlights セクション -->
+<section id="highlights" class="section fade-in">
+  <div class="container">
+    <div class="section-header">
+      <h2><a href="#highlights-detail">Highlights</a></h2>
+      <a class="info-icon" href="#highlights-detail" title="詳細を見る">i</a>
+    </div>
+    <ul class="highlights-list">
+      <li><strong>スピード重視</strong>：高速な読み込みと快適な操作。</li>
+      <li><strong>美しいデザイン</strong>：ミニマルかつ洗練されたUI。</li>
+      <li><strong>レスポンシブ対応</strong>：あらゆるデバイスに最適化。</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Testimonials セクション -->
+<section id="testimonials" class="section fade-in">
+  <div class="container">
+    <div class="section-header">
+      <h2><a href="#testimonials-detail">Testimonials</a></h2>
+      <a class="info-icon" href="#testimonials-detail" title="詳細を見る">i</a>
+    </div>
+    <div class="testimonials-list">
+      <blockquote>「このサイトのデザインに心動かされました！」 – A. Tanaka</blockquote>
+      <blockquote>「UXが素晴らしい。特にモバイル表示が快適。」 – B. Suzuki</blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- Call to Action セクション -->
+<section id="cta" class="section fade-in">
+  <div class="container">
+    <div class="section-header">
+      <h2><a href="#cta-detail">Interested?</a></h2>
+      <a class="info-icon" href="#cta-detail" title="詳細を見る">i</a>
+    </div>
+    <p class="cta-text">さらに詳しく知りたい方は、こちらからお気軽にお問い合わせください。</p>
+    <a class="cta-button" href="#contact">Contact Us</a>
+  </div>
+</section>
+<!-- About セクション -->
+<section id="about" class="section fade-in">
+  <div class="container">
+    <div class="section-header">
+      <h2><a href="#about-detail">About</a></h2>
+      <a class="info-icon" href="#about-detail" title="詳細を見る">i</a>
+    </div>
+    <p>こんにちは、デザインとフロントエンド開発を得意とする<span class="highlight">ウェブクリエイターの山田太郎</span>です。過去5年間で、50以上のWebサイトやアプリを手掛けてきました。</p>
+    <p>コーディング・デザイン・ユーザー体験すべてにこだわるスタイルで、レスポンシブかつ美しいインターフェイスを提供します。</p>
+  </div>
+</section>
+
+<!-- Highlights セクション -->
+<section id="highlights" class="section fade-in">
+  <div class="container">
+    <div class="section-header">
+      <h2><a href="#highlights-detail">Highlights</a></h2>
+      <a class="info-icon" href="#highlights-detail" title="詳細を見る">i</a>
+    </div>
+    <ul class="highlights-list">
+      <li><strong>高速パフォーマンス</strong>：画像最適化とコード軽量化による高速表示。</li>
+      <li><strong>洗練されたデザイン</strong>：ミニマルかつ見やすいUIを優先。</li>
+      <li><strong>モバイル最適化</strong>：スマホ・タブレットでも快適な表示。</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Works セクション -->
+<section id="works" class="section fade-in">
+  <div class="container">
+    <div class="section-header">
+      <h2><a href="#works-detail">Works</a></h2>
+      <a class="info-icon" href="#works-detail" title="詳細を見る">i</a>
+    </div>
+    <div class="works-grid">
+      <div class="work-item">
+        <h3>プロジェクトA</h3>
+        <p>Reactによる動的サイト構築。UX設計とUIデザインも担当。</p>
+      </div>
+      <div class="work-item">
+        <h3>プロジェクトB</h3>
+        <p>ECサイトのレスポンシブリニューアル。WordPressカスタマイズ。</p>
+      </div>
+      <div class="work-item">
+        <h3>プロジェクトC</h3>
+        <p>データ可視化アプリ開発。Chart.jsを使用。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials セクション -->
+<section id="testimonials" class="section fade-in">
+  <div class="container">
+    <div class="section-header">
+      <h2><a href="#testimonials-detail">Testimonials</a></h2>
+      <a class="info-icon" href="#testimonials-detail" title="詳細を見る">i</a>
+    </div>
+    <div class="testimonials-list">
+      <blockquote>「山田さんのおかげで、サイトの読み込み速度が劇的に改善しました！」 – 株式会社ABC</blockquote>
+      <blockquote>「デザイン性と使い勝手のバランスが本当に良い。信頼できる方です。」 – フリーランスBさん</blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- CTA セクション -->
+<section id="cta" class="section fade-in">
+  <div class="container">
+    <div class="section-header">
+      <h2><a href="#cta-detail">Interested?</a></h2>
+      <a class="info-icon" href="#cta-detail" title="詳細を見る">i</a>
+    </div>
+    <p class="cta-text">一緒に素敵なウェブを作りませんか？どんな小さなことでもお気軽にご相談ください。</p>
+    <a class="cta-button" href="#contact">Contact Me</a>
+  </div>
+</section>
